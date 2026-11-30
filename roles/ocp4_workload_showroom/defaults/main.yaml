@@ -154,7 +154,7 @@ ocp4_workload_showroom_runtime_automation_enable: false
 # v1.3.3 additionally fixes the /stream/{module}/{stage} endpoint to pass
 # k8s_kubeconfig (and other USER_DATA extravars) through to streamed playbooks.
 # Override to "" to fall back to the chart's own default image.
-ocp4_workload_showroom_runtime_automation_image: "quay.io/rhpds/zerotouch-automation:v1.4.0"
+ocp4_workload_showroom_runtime_automation_image: "quay.io/rhpds/zerotouch-automation:v1.4.1"
 ocp4_workload_showroom_runtime_automation_environment_variables: {}
 # Ansible credentials for runtime automation playbooks that target remote hosts.
 # Optional; only needed when playbooks SSH to remote hosts.
